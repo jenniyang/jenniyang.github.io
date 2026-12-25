@@ -1,0 +1,140 @@
+{
+  "profile": {
+    "name": "Jennifer Yang",
+    "initials": "JY",
+    "role": "AI engineer & cognitive science researcher",
+    "headline": "Building AI with people in mind.",
+    "intro": "I’m a UC Berkeley senior working at the intersection of artificial intelligence, human cognition, and interactive technology. I build intelligent systems, investigate how they reason, and explore how they can better support people.",
+    "location": "San Francisco Bay Area, California",
+    "education": "UC Berkeley · Cognitive Science",
+    "graduation": "Class of 2027",
+    "email": "jen-yang@berkeley.edu",
+    "linkedin": "https://www.linkedin.com/in/jenniferbyang",
+    "about": "I’m interested in how people think, learn, and make decisions—and how that understanding can inform the technology we build. At Berkeley, I study Cognitive Science with minors in Computer Science and Data Science. My work spans clinical AI, computational cognitive science, and student-centered technology.",
+    "personal": "Outside the lab, I’m a competitive figure skater and PR Chair of Cal Figure Skating, a first violinist in the UC Berkeley Philharmonic Orchestra, and a member of KOSMOS in the Berkeley Dance Community. These experiences have shaped my appreciation for collaboration, discipline, creativity, and community.",
+    "interests": ["Human-centered AI", "Human–AI interaction", "Computational cognition", "LLM evaluation", "Responsible AI"],
+    "principles": ["Start with the human problem.", "Evaluate behavior, not just capability.", "Build for agency, context, and trust."]
+  },
+  "projects": [
+    {
+      "id": "gpt-of-eeg",
+      "title": "GPT of EEG",
+      "category": "Applied AI · Healthcare",
+      "description": "A retrieval-augmented clinical AI system that helps make structured patient information easier to find and interpret.",
+      "organization": "Neumarker Inc.",
+      "role": "Data Science Intern / AI Engineer (Contractor)",
+      "period": "Jun 2026 – Present",
+      "theme": "teal",
+      "visual": "retrieval",
+      "image": "",
+      "tags": ["Python", "RAG", "Qdrant", "Ollama"],
+      "metrics": [{"value":"200+","label":"Evaluation queries"},{"value":"Section-based","label":"Strongest tested chunking approach"}],
+      "problem": "Clinical records often contain relevant information distributed across sections. An AI assistant that retrieves isolated passages may lose contextual relationships needed to interpret an answer. The challenge was to make structured patient information easier to retrieve while preserving meaningful context.",
+      "contribution": "I developed a Python-based retrieval-augmented generation system for clinician support, integrating document processing, Qdrant vector search, locally hosted embedding models through Ollama, and Llama-based generation.",
+      "workflow": ["Structured records","Chunk & embed","Retrieve context","Generate response"],
+      "decisions": [
+        {"title":"Represent information in context","body":"I compared several document chunking strategies, including section-based chunking, to investigate how the representation of the source record affects retrieval."},
+        {"title":"Evaluate at the retrieval level","body":"I evaluated multiple chunking approaches across more than 200 queries. Section-based chunking was the strongest tested approach for preserving contextual relationships in structured clinical records."},
+        {"title":"Support, rather than replace, judgment","body":"The system is intended to support information discovery. The ability to trace retrieved evidence and communicate uncertainty matters as much as answer fluency."}
+      ],
+      "outcome":"The evaluation identified section-based chunking as the most promising tested approach for preserving context. The project reinforced that upstream information design can shape whether an answer is useful downstream.",
+      "next":"I would evaluate whether clinicians can trace retrieved evidence, whether uncertainty is communicated clearly, and whether the system reduces search effort without encouraging overreliance.",
+      "note":"Conceptual system overview; no patient records or proprietary implementation details are displayed.",
+      "links":[]
+    },
+    {
+      "id": "social-reasoning",
+      "title": "Social Reasoning in LLMs",
+      "category": "Research · Computational Cognition",
+      "description": "Investigating how vision-language models interpret goals and social information through controlled cognitive experiments.",
+      "organization": "Computational Cognitive Science Lab, UC Berkeley",
+      "role": "Research Assistant",
+      "period": "Jul 2025 – Present",
+      "theme": "lavender",
+      "visual": "research",
+      "image": "",
+      "tags": ["Python", "Vision-language models", "Experimental design"],
+      "metrics": [{"value":"3","label":"Model families"},{"value":"10","label":"Experimental conditions"},{"value":"1,000+","label":"Trials"}],
+      "problem": "Can models infer an agent’s goal from its actions in ways that resemble human social cognition? I investigate goal-directed reasoning and how it changes with the cues and prompts available to the model.",
+      "contribution": "Working with Prof. Bill Thompson, I developed a repeatable Python evaluation pipeline to test ChatGPT, Claude, and Gemini across controlled experimental conditions. I designed prompting strategies and analyzed responses both quantitatively and qualitatively.",
+      "workflow": ["Visual scenario","Controlled prompt","Model response","Pattern analysis"],
+      "decisions": [
+        {"title":"Control the input","body":"Vary the conditions and prompting strategies to distinguish changes in the reasoning task from changes in presentation."},
+        {"title":"Compare systematically","body":"Run a repeatable pipeline across model families instead of relying on individual responses as evidence of reasoning ability."},
+        {"title":"Connect model behavior to cognition","body":"Examine systematic patterns in model behavior and compare them with questions about human reasoning."}
+      ],
+      "outcome":"The evaluation pipeline supports systematic comparisons across 10 conditions and more than 1,000 trials. This research also informs my honors thesis, advised by Prof. Fei Xu, on social reasoning in human infants and LLMs.",
+      "next":"I’m interested in investigating whether AI interfaces can make model limitations more visible so people can calibrate their trust in AI responses.",
+      "note":"Conceptual research workflow. Unpublished stimuli, data, and findings are not reproduced.",
+      "links":[]
+    },
+    {
+      "id":"touch-grass",
+      "title":"Touch Grass",
+      "category":"Hackathon · Digital Well-being",
+      "description":"A context-aware Chrome extension that uses AI to encourage intentional browsing and interrupt doomscrolling.",
+      "organization":"UC Berkeley AI Hackathon",
+      "role":"Project developer",
+      "period":"2026",
+      "theme":"green",
+      "visual":"intervention",
+      "image":"",
+      "tags":["React","Claude API","Chrome Extension"],
+      "metrics":[],
+      "problem":"Doomscrolling can turn an otherwise purposeful browsing session into prolonged, automatic use. A poorly timed reminder can introduce more frustration than benefit. We explored whether context could make digital well-being interventions more relevant.",
+      "contribution":"I built an AI-powered Chrome extension using React and the Claude API, incorporating browsing behavior, Google Calendar context, and vulnerability scoring to inform personalized interventions.",
+      "workflow":["Browsing & calendar context","Vulnerability scoring","Personalized intervention"],
+      "decisions":[
+        {"title":"Use context","body":"Browsing activity and calendar context can provide signals about a user's situation rather than relying solely on a fixed time threshold."},
+        {"title":"Be thoughtful about timing","body":"Vulnerability scoring provides a basis for determining when an intervention may be useful. Calibration matters because unnecessary prompts can themselves become a distraction."},
+        {"title":"Make interventions relevant","body":"A language model can adapt suggestions to context, but those suggestions should remain respectful, transparent, and easy to dismiss."}
+      ],
+      "outcome":"The hackathon prototype explored a more personalized alternative to one-size-fits-all browsing reminders. It gave me experience combining behavioral context, AI, and a user-facing interaction.",
+      "next":"I would compare personalized and generic reminders in a usability study, measuring perceived helpfulness, interruption burden, control, and willingness to keep using the extension. Future iterations should make use of context transparent and configurable.",
+      "note":"Conceptual interaction flow; not a screenshot of the extension.",
+      "links":[]
+    },
+    {
+      "id":"lockedin",
+      "title":"LockedIn",
+      "category":"Hackathon · Student Technology",
+      "description":"A mobile prototype for student productivity and social accountability, with student-focused onboarding.",
+      "organization":"Cal Hacks 12.0",
+      "role":"Project developer",
+      "period":"2025",
+      "theme":"blue",
+      "visual":"onboarding",
+      "image":"",
+      "tags":["React Native","TypeScript","Mobile development"],
+      "metrics":[],
+      "problem":"Students often want to stay accountable to their goals while navigating busy schedules. Social accountability can provide a shared sense of purpose, but entry and setup need to be straightforward.",
+      "contribution":"I developed core mobile app functionality in React Native and TypeScript, implementing .edu email validation, profile setup, application navigation, and persistent local storage.",
+      "workflow":["Student entry",".edu validation","Profile setup","App navigation"],
+      "decisions":[
+        {"title":"Establish a student audience","body":"I implemented .edu email validation as part of student-oriented onboarding. A future version should also accommodate students whose institutions use other domains."},
+        {"title":"Create a clear onboarding path","body":"I built profile setup and navigation to support the transition from onboarding into the app experience."},
+        {"title":"Preserve local state","body":"Persistent local storage supports continuity in the prototype without requiring users to repeat setup. It does not by itself establish cross-device synchronization or secure authentication."}
+      ],
+      "outcome":"I implemented a functional onboarding and navigation foundation for a student-centered social accountability app.",
+      "next":"I would test the onboarding flow with students and evaluate completion, time on task, and clarity, then study how social accountability affects motivation while remaining sensitive to privacy and social pressure.",
+      "note":"Conceptual onboarding flow; not an actual app screenshot.",
+      "links":[]
+    }
+  ],
+  "experience":[
+    {"organization":"Neumarker Inc.","role":"AI Engineer (Contractor)","period":"Aug 2026 – Present","description":"Developing applied AI systems for clinician support, including retrieval-augmented generation and structured information retrieval.","linkProject":"gpt-of-eeg"},
+    {"organization":"Neumarker Inc.","role":"Data Science Intern","period":"Jun 2026 – Aug 2026","description":"Developed and evaluated a clinical RAG pipeline, comparing document chunking approaches across 200+ queries.","linkProject":"gpt-of-eeg"},
+    {"organization":"Computational Cognitive Science Lab · UC Berkeley","role":"Research Assistant","period":"Jul 2025 – Present","description":"Developing evaluation pipelines and studying model reasoning in collaboration with Prof. Bill Thompson.","linkProject":"social-reasoning"},
+    {"organization":"Berkeley Early Learning Lab · UC Berkeley","role":"Research Assistant","period":"Feb 2025 – Present","description":"Supported five behavioral studies of infant learning under Prof. Fei Xu, processing data across 500+ participants and 5,000+ trials. Recipient of an Undergraduate Research Apprentice Program Fellowship."}
+  ],
+  "skills":[
+    {"group":"Programming","items":["Python","C / C++","Java","JavaScript / TypeScript","R","SQL","Scheme"]},
+    {"group":"AI & Data","items":["PyTorch","TensorFlow","scikit-learn","NumPy","Pandas","LLM evaluation","RAG","Prompt engineering"]},
+    {"group":"Systems & Product","items":["React","React Native","Qdrant","Ollama","Git","Docker","PostgreSQL","Jupyter"]}
+  ],
+  "activities":[
+    {"title":"Figure skating","description":"Competitive athlete and PR Chair, Cal Figure Skating. Sixth place at the 2024 U.S. National Intercollegiate Figure Skating Final."},
+    {"title":"Music","description":"First violinist in the UC Berkeley Philharmonic Orchestra."},
+    {"title":"Dance & community","description":"Member of KOSMOS, Berkeley Dance Community, and teaching assistant for dance courses."}
+  ]
+}
