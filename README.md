@@ -31,7 +31,7 @@ To replace a conceptual diagram with a real project screenshot, put the image in
 2. Upload the extracted files and folders to the root of the repository, including index.html, content.json, and assets/. Do not upload the ZIP itself.
 3. Open Settings → Pages. Under Build and deployment, set Source to Deploy from a branch.
 4. Select main and /(root), then Save.
-5. After deployment finishes, GitHub Pages displays the site's URL. If using the personal homepage repository name, the site URL will be https://YOUR_USERNAME.github.io/. If using a portfolio repository, the URL will be https://YOUR_USERNAME.github.io/portfolio/.
+5. After deployment finishes, GitHub Pages displays the site's URL. If using the personal homepage repository name, the site URL will be https://jenniyang.github.io/. If using a portfolio repository, the URL will be https://jenniyang.github.io/portfolio/.
 
 Alternatively, push from Terminal after creating an empty repository:
 
